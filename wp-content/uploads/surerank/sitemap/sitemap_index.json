@@ -1,0 +1,18 @@
+[
+    {
+        "link": "http:\/\/localhost\/wordpress\/wordpress\/post-type-elementor_library-sitemap-1.xml",
+        "updated": "2025-11-23T06:58:51+00:00"
+    },
+    {
+        "link": "http:\/\/localhost\/wordpress\/wordpress\/post-type-page-sitemap-1.xml",
+        "updated": "2025-11-23T06:58:51+00:00"
+    },
+    {
+        "link": "http:\/\/localhost\/wordpress\/wordpress\/post-type-post-sitemap-1.xml",
+        "updated": "2025-11-23T06:58:51+00:00"
+    },
+    {
+        "link": "http:\/\/localhost\/wordpress\/wordpress\/taxonomy-type-category-sitemap-1.xml",
+        "updated": "2025-11-23T06:58:51+00:00"
+    }
+]

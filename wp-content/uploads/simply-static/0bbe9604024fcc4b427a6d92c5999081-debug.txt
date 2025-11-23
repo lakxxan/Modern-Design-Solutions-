@@ -1,0 +1,18 @@
+[2025-11-23 08:39:55] [class-ss-archive-creation-job.php:160] Not starting; we're already in the middle of a job
+[2025-11-23 08:39:56] [class-ss-wp-includes-crawler.php:160] Processing batch of 100 URLs for Includes Directory crawler
+[2025-11-23 08:39:56] [class-ss-wp-includes-crawler.php:160] Processing batch of 100 URLs for Includes Directory crawler
+[2025-11-23 08:39:56] [class-ss-wp-includes-crawler.php:160] Processing batch of 100 URLs for Includes Directory crawler
+[2025-11-23 08:39:57] [class-ss-wp-includes-crawler.php:160] Processing batch of 100 URLs for Includes Directory crawler
+[2025-11-23 08:39:57] [class-ss-wp-includes-crawler.php:160] Processing batch of 22 URLs for Includes Directory crawler
+[2025-11-23 08:39:57] [class-ss-wp-includes-crawler.php:149] WP Includes crawler added 924 URLs (streamed)
+[2025-11-23 08:39:57] [class-ss-discover-urls-task.php:56] Added 924 URLs via Includes Directory Crawler
+[2025-11-23 08:39:57] [class-ss-task.php:44] Status message: [discover_urls] Added 924 URLs via Includes Directory Crawler
+[2025-11-23 08:39:57] [class-ss-task.php:44] Status message: [discover_urls] Added 8139 URLs via Crawler
+[2025-11-23 08:39:57] [class-ss-archive-creation-job.php:223] Task performed: 1
+[2025-11-23 08:39:57] [class-ss-archive-creation-job.php:247] We've found our next task: fetch_urls
+[2025-11-23 08:39:58] [class-ss-background-process.php:422] Maybe handling: Site ID: 1
+[2025-11-23 08:41:25] [class-ss-admin-settings.php:1524] Received request to pause static archive generation
+[2025-11-23 08:41:25] [class-ss-archive-creation-job.php:427] Status message: [pause] Export paused.
+[2025-11-23 08:41:27] [class-ss-admin-settings.php:1543] Received request to resume static archive generation
+[2025-11-23 08:41:27] [class-ss-archive-creation-job.php:427] Status message: [resume] Export resumed.
+[2025-11-23 08:41:28] [class-ss-background-process.php:422] Maybe handling: Site ID: 1
